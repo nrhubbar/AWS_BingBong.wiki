@@ -1,3 +1,6 @@
+* The **browser** is the app runtime!
+
+#### Life Cycle
 1. **Browser** makes a request to a server
 2. **Server** responds with html page containing a script element
 3. **Browser** makes a request for the script
