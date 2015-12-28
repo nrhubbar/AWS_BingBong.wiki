@@ -50,7 +50,6 @@ cd AWS_BingBong
 git pull #pulls down the latest version of the repository if that wasn't done in the clone
 npm install #this install all of the depenicies listed in the Package.json file
 bower install
-bower install bootstrap
 cd greeter
 ember server #Optional, but this will start the server. I can take up to 2 minutes to full start, but once started you can go to [http://localhost:8080] to view the server
 #Ctrl + C to close server
