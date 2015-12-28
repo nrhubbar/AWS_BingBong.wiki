@@ -157,3 +157,7 @@ satisfy the range.
 
 If you want to know if a version satisfies or does not satisfy a
 range, use the `satisfies(version, range)` function.
+
+
+
+_**Sources:**_ [SemVar GitHub](https://github.com/npm/node-semver)
